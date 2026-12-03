@@ -61,6 +61,7 @@ At every boot, the module's `post-fs-data.sh` script locates the active `floatin
 
 
 * **How to Uninstall:** Open your root manager, toggle off or remove the module, and reboot. Your device will immediately revert to stock AOD behavior with zero leftover changes.
+* Problems: This module isn't completely perfect so report for problems
 
 ---
 
