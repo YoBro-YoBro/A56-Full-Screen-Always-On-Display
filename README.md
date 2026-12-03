@@ -59,7 +59,7 @@ At every boot, the module's `post-fs-data.sh` script locates the active `floatin
 
 ## Known Notes & Uninstallation
 
-* **Screen-Off Transition Delay:** Because the Galaxy A56 uses a standard Super AMOLED panel rather than a variable-refresh LTPO panel found on Galaxy S-series flagships, you may observe a brief **1–2 second pause** after locking the phone before AOD settles into its low-power state. This is an expected hardware/One UI behavior when running `AOD_FULLSCREEN=1` on non-LTPO displays.
+
 * **How to Uninstall:** Open your root manager, toggle off or remove the module, and reboot. Your device will immediately revert to stock AOD behavior with zero leftover changes.
 
 ---
